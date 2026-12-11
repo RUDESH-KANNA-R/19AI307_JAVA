@@ -1,51 +1,88 @@
-# Ex.No:5(B) TIGHTLY ENCAPSULATED CLASS
-
+# Ex.No:5(A)  DATA HIDING AND ENCAPSULATION
 ## AIM:
-To Create a java program to display the value of volume of cylinder get the radius and height value as input and use tightly encapsulated class.
+To Create a java program to display the age of the person.Use access modifier private to achieve the data hiding concepts.
 
 ## ALGORITHM :
-1.	Start the program.
-2.	Define `Cylinder` class:
--	a) Private variables `radius` and `height`
--	b) `setRadius(int r)` and `setHeight(int h)` methods to set values
--	c) `getVolume()` method:
-- i) Calculate and print `volume = pi * radius * radius * height`
-3.	In `Main` class `main` method:
--	a) Use `Scanner` to read `radius` and `height`
--	b) Create `Cylinder` object, set values, and call `getVolume()`
-4.	End
+1. Start
 
+2.  Import the Scanner class for input.
 
+3. Define class Person:
 
+   Declare a private int variable age.
+   
+   Create a method setAge(int age):
+   
+   Assign the input parameter age to the instance variable age.
+   
+   Create a method getAge():
+   
+   Return the value of age.
 
+4. Define class Main:
 
+   In the main method:
+   
+   Create a Scanner object scanner to read user input.
+   
+   Create an object p of class Person.
+   
+   Read an integer from the user and store it in inputAge.
+   
+   Call p.setAge(inputAge) to set the age in the Person object.
+   
+   Print "My age is " followed by the value returned by p.getAge().
+   
+   Close the scanner.
 
-
+5. End
 
 
 ## PROGRAM:
  ```
 /*
-Program to implement a tightly encapsulated class using Java
-Developed by: 
-RegisterNumber:  
+Program to implement a Data Hiding & Encapsulation using Java
+Developed by: RUDESH KANNA R
+RegisterNumber: 212223233002
 */
 ```
 
 ## Sourcecode.java:
 
+```
+import java.util.Scanner;
 
+class Person {
+    private int age;
 
+    public void setAge(int age) {
+        this.age = age;
+    }
 
+    public int getAge() {
+        return age;
+    }
+}
 
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        Person p = new Person();
 
+        int inputAge = scanner.nextInt();
+        p.setAge(inputAge);
+
+        System.out.println("My age is " + p.getAge());
+        scanner.close();
+    }
+}
+```
 
 ## OUTPUT:
 
+![image](https://github.com/user-attachments/assets/781fdc29-385a-4a25-bdb3-72d4c304f256)
 
 
 ## RESULT:
-Thus a java program to display the value of volume of cylinder get the radius and height value as input and use tightly encapsulated class was executed successfully.
 
-
-
+Thus , the  java program to display the age of the person.Use access modifier private to achieve the data hiding concepts.
