@@ -55,4 +55,3 @@ public class CubeCalculator {
 ## RESULT:
 
 Thus the java program for calculate cube of a number using static method has been executed successfully.
-](https://github.com/RUDESH-KANNA-R/19AI307_JAVA/tree/main/Module-01)
